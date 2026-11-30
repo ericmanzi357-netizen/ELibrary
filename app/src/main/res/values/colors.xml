@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary RP Huye colors -->
+    <color name="rp_navy">#173B73</color>
+    <color name="rp_blue">#2454B8</color>
+    <color name="rp_light_blue">#EAF1FC</color>
+    <color name="splash_bg">#112A54</color>
+    <color name="splash_pill_bg">#1D3D73</color>
+
+    <!-- Background colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="screen_background">#F7F9FC</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#18243A</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_hint">#A0AEC0</color>
+    <color name="text_splash_subtitle">#90A4C8</color>
+
+    <!-- Indicators & Badges -->
+    <color name="indicator_active">#2454B8</color>
+    <color name="indicator_inactive">#E2E8F0</color>
+    <color name="badge_bg">#EAF1FC</color>
+
+    <!-- Other colors -->
+    <color name="border_color">#E2E8F0</color>
+    <color name="success">#16865C</color>
+    <color name="error">#D64545</color>
+</resources>

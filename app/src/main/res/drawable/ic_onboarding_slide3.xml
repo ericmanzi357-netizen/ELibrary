@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="280"
+    android:viewportHeight="220">
+
+    <!-- Card Background -->
+    <path
+        android:pathData="M10,20 C10,12 18,4 26,4 H254 C262,4 270,12 270,20 V200 C270,208 262,216 254,216 H26 C18,216 10,208 10,200 Z"
+        android:fillColor="#EAF1FC"/>
+
+    <!-- ID Card Visual -->
+    <path
+        android:pathData="M40,40 H240 C248,40 254,46 254,54 V166 C254,174 248,180 240,180 H40 C32,180 26,174 26,166 V54 C26,46 32,40 40,40 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Avatar circle -->
+    <path
+        android:pathData="M70,80 C70,68 80,58 92,58 C104,58 114,68 114,80 C114,92 104,102 92,102 C80,102 70,92 70,80 Z"
+        android:fillColor="#2454B8"/>
+
+    <!-- Details lines -->
+    <path
+        android:pathData="M130,65 H220 V72 H130 Z"
+        android:fillColor="#173B73"/>
+    <path
+        android:pathData="M130,82 H190 V87 H130 Z"
+        android:fillColor="#718096"/>
+    <path
+        android:pathData="M130,96 H170 V100 H130 Z"
+        android:fillColor="#A0AEC0"/>
+
+    <!-- Green download badge -->
+    <path
+        android:pathData="M190,130 C190,120 200,110 215,110 C230,110 240,120 240,130 C240,145 230,155 215,155 C200,155 190,145 190,130 Z"
+        android:fillColor="#16865C"/>
+
+    <!-- Download Arrow -->
+    <path
+        android:pathData="M215,120 V138 M208,131 L215,138 L222,131"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"/>
+
+</vector>

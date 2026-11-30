@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Outer shield / crest background -->
+    <path
+        android:pathData="M40,6 L68,18 V42 C68,58 40,74 40,74 C40,74 12,58 12,42 V18 Z"
+        android:fillColor="#1B4282"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"/>
+
+    <path
+        android:pathData="M40,11 L63,21 V40 C63,53 40,67 40,67 C40,67 17,53 17,40 V21 Z"
+        android:fillColor="#2454B8"/>
+
+    <!-- Gold ribbon/star accent -->
+    <path
+        android:pathData="M40,20 L44,28 L52,29 L46,35 L48,43 L40,39 L32,43 L34,35 L28,29 L36,28 Z"
+        android:fillColor="#F5B800"/>
+
+    <!-- RP Text badge -->
+    <path
+        android:pathData="M32,48 H48 V56 H32 Z"
+        android:fillColor="#FFFFFF"/>
+
+</vector>

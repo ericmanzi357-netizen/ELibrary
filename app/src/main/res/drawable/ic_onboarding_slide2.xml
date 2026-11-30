@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="280"
+    android:viewportHeight="220">
+
+    <!-- Card Background -->
+    <path
+        android:pathData="M10,20 C10,12 18,4 26,4 H254 C262,4 270,12 270,20 V200 C270,208 262,216 254,216 H26 C18,216 10,208 10,200 Z"
+        android:fillColor="#EAF1FC"/>
+
+    <!-- Category Pill 1 -->
+    <path
+        android:pathData="M40,30 H240 C245,30 250,35 250,40 V75 C250,80 245,85 240,85 H40 C35,85 30,80 30,75 V40 C30,35 35,30 40,30 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M50,50 H180 V55 H50 Z"
+        android:fillColor="#173B73"/>
+
+    <!-- Category Pill 2 -->
+    <path
+        android:pathData="M40,95 H240 C245,95 250,100 250,105 V140 C250,145 245,150 240,150 H40 C35,150 30,145 30,140 V105 C30,100 35,95 40,95 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M50,115 H160 V120 H50 Z"
+        android:fillColor="#2454B8"/>
+
+    <!-- Category Pill 3 -->
+    <path
+        android:pathData="M40,160 H240 C245,160 250,165 250,170 V195 C250,200 245,205 240,205 H40 C35,205 30,200 30,195 V170 C30,165 35,160 40,160 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M50,178 H140 V183 H50 Z"
+        android:fillColor="#16865C"/>
+
+</vector>

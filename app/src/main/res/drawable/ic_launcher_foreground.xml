@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer shield shape -->
+    <path
+        android:pathData="M54,22 L82,34 V56 C82,72 54,86 54,86 C54,86 26,72 26,56 V34 Z"
+        android:fillColor="#2454B8"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"/>
+
+    <!-- Gold Accent Star / Ribbon at top of shield -->
+    <path
+        android:pathData="M54,30 L57,36 L64,37 L59,42 L60,49 L54,45 L48,49 L49,42 L44,37 L51,36 Z"
+        android:fillColor="#F5B800"/>
+
+    <!-- Open Book icon inside shield -->
+    <path
+        android:pathData="M34,54 C40,52 48,53 54,56 C60,53 68,52 74,54 V70 C68,68 60,69 54,72 C48,69 40,68 34,70 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Book Center Spine -->
+    <path
+        android:pathData="M54,56 V72"
+        android:strokeColor="#173B73"
+        android:strokeWidth="2"/>
+
+</vector>

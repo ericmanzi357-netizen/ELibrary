@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="280"
+    android:viewportHeight="220">
+
+    <!-- Background Card -->
+    <path
+        android:pathData="M10,20 C10,12 18,4 26,4 H254 C262,4 270,12 270,20 V200 C270,208 262,216 254,216 H26 C18,216 10,208 10,200 Z"
+        android:fillColor="#EAF1FC"/>
+
+    <!-- Book 1 Cover (Center main) -->
+    <path
+        android:pathData="M95,30 H185 C190,30 194,34 194,39 V181 C194,186 190,190 185,190 H95 C90,190 86,186 86,181 V39 C86,34 90,30 95,30 Z"
+        android:fillColor="#173B73"/>
+
+    <!-- Book 1 Title Details -->
+    <path
+        android:pathData="M102,60 H178 V64 H102 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M102,72 H160 V75 H102 Z"
+        android:fillColor="#F5B800"/>
+    <path
+        android:pathData="M102,150 H150 V153 H102 Z"
+        android:fillColor="#90A4C8"/>
+
+    <!-- Circuit Graphic on Book -->
+    <path
+        android:pathData="M140,90 L160,110 L120,130 L140,150"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"/>
+
+</vector>
